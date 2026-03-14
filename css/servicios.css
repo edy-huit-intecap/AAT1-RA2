@@ -1,0 +1,64 @@
+#servicios {
+  background-color: dodgerblue;
+}
+
+#servicios h1 {
+  color: white;
+  padding: 20px;
+}
+
+.servicios-container {
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  background-color: dodgerblue;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.servicios-container h1 {
+  color: white;
+}
+
+.servicios-container .card {
+  width: 30%;
+  margin: 20px 0 20px 0;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+.servicios-container .card h4 {
+  margin: 0;
+  padding: 10px;
+}
+
+.servicios-container .card p {
+  margin: 0;
+  padding: 0 10px 10px 10px;
+  text-align: center;
+}
+
+.servicios-container .card a {
+  margin: auto 0 0 0;
+  padding: 10px;
+  text-align: right;
+}
+
+.servicios-container .card img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 760px) {
+  .servicios-container {
+    padding: 10px;
+    flex-direction: column;
+  }
+
+  .servicios-container .card {
+    width: 100%;
+    margin: 10px auto 10px auto;
+  }
+}

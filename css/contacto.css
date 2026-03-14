@@ -1,0 +1,32 @@
+.contacto-container {
+  width: 100%;
+  margin: 40px auto 40px auto;
+  padding: 40px 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: dodger;
+}
+
+.contacto h1 {
+  margin: 0;
+  padding: 40px 0 0 0;
+}
+
+.contacto-form {
+  width: 100%;
+  padding: 40px;
+  margin: 40px 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #1d293d;
+  border: 1px solid black;
+  border-radius: 8px;
+  color: white;
+}
+
+.contacto-form textarea {
+  height: 200px;
+  resize: none;
+  margin-bottom: 20px;
+}
